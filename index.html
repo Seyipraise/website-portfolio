@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Olayori A. Oluwaseyi | Premium Website Developer & Digital Builder</title>
+    
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="Portfolio of Olayori A. Oluwaseyi, a premium Website Developer and Landing Page Specialist building Awwwards-winning, high-converting digital experiences.">
+    <meta name="keywords" content="Website Developer, Web Design, Landing Page Specialist, React Developer, UI/UX, Front-End Engineer, Olayori Oluwaseyi">
+    <meta name="author" content="Olayori A. Oluwaseyi">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Olayori A. Oluwaseyi | Premium Website Developer">
+    <meta property="og:description" content="I build high-end websites that help businesses attract customers, build trust, and increase conversions.">
+    <meta property="og:image" content="assets/developer_portrait.png">
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:title" content="Olayori A. Oluwaseyi | Premium Website Developer">
+    <meta property="twitter:description" content="I build high-end websites that help businesses attract customers, build trust, and increase conversions.">
+    <meta property="twitter:image" content="assets/developer_portrait.png">
+
+    <!-- Favicon (Fallback character) -->
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>⚡</text></svg>">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@300;400;600;700;800;900&display=swap" rel="stylesheet">
+
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Custom Cursor -->
+    <div class="custom-cursor" id="custom-cursor"></div>
+    <div class="custom-cursor-glow" id="custom-cursor-glow"></div>
+
+    <!-- Ambient Glowing Orbs -->
+    <div class="bg-glow-orb orb-1"></div>
+    <div class="bg-glow-orb orb-2"></div>
+    <div class="bg-glow-orb orb-3"></div>
+
+    <!-- Noise Texture Overlay -->
+    <div class="bg-noise"></div>
+
+    <!-- Header / Navigation -->
+    <header class="header">
+        <div class="header-container">
+            <a href="#hero" class="logo" id="logo">
+                <span class="logo-accent">&lt;</span>OLAYORI<span class="logo-accent"> /&gt;</span>
+            </a>
+            <nav class="nav">
+                <ul>
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#projects" class="nav-link">Projects</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="header-cta">
+                <a href="#contact" class="btn btn-nav btn-magnetic">Let's Talk</a>
+            </div>
+            <!-- Mobile Menu Toggle -->
+            <button class="mobile-menu-toggle" id="menu-toggle" aria-label="Toggle Menu">
+                <i data-lucide="menu"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-nav" id="mobile-nav">
+        <ul>
+            <li><a href="#about" class="mobile-nav-link">About</a></li>
+            <li><a href="#projects" class="mobile-nav-link">Projects</a></li>
+            <li><a href="#contact" class="mobile-nav-link">Contact</a></li>
+            <li><a href="#contact" class="btn btn-primary mobile-cta btn-magnetic">Let's Talk</a></li>
+        </ul>
+    </div>
+
+    <!-- Main Content Container -->
+    <main>
+        
+        <!-- SECTION 1: HERO -->
+        <section id="hero" class="hero-section">
+            <div class="grid-container hero-grid">
+                
+                <!-- Hero Left Info -->
+                <div class="hero-info">
+                    <span class="hero-subtitle">Hello, I'm</span>
+                    <h1 class="hero-title">Olayori A. Oluwaseyi</h1>
+                    <div class="roles-container">
+                        <span class="role-static">I am a&nbsp;</span>
+                        <div class="role-rotator" id="role-rotator">
+                            <span class="role-item active">Website Developer</span>
+                            <span class="role-item">Landing Page Specialist</span>
+                            <span class="role-item">Creative Problem Solver</span>
+                            <span class="role-item">Digital Builder</span>
+                        </div>
+                    </div>
+                    <p class="hero-desc">
+                        I build modern, expensive-looking websites that help businesses attract customers, build trust, and scale conversions through Awwwards-level design.
+                    </p>
+                    <div class="hero-ctas">
+                        <a href="#projects" class="btn btn-primary btn-magnetic">View Projects <i data-lucide="arrow-right"></i></a>
+                        <a href="#contact" class="btn btn-secondary btn-magnetic">Let's Work Together</a>
+                    </div>
+                </div>
+
+                <!-- Hero Right Media (Portrait) -->
+                <div class="hero-media">
+                    <div class="portrait-wrapper">
+                        <div class="portrait-glow"></div>
+                        <div class="portrait-inner">
+                            <img src="assets/developer_portrait.png" alt="Olayori A. Oluwaseyi portrait" class="portrait-img">
+                        </div>
+                    </div>
+
+                    <!-- Floating Metrics -->
+                    <div class="floating-metric metric-1" data-metric="50">
+                        <div class="metric-number"><span class="counter" data-target="50">0</span>+</div>
+                        <div class="metric-label">Projects Delivered</div>
+                    </div>
+                    <div class="floating-metric metric-2" data-metric="3">
+                        <div class="metric-number"><span class="counter" data-target="3">0</span>+</div>
+                        <div class="metric-label">Years Experience</div>
+                    </div>
+                    <div class="floating-metric metric-3" data-metric="95">
+                        <div class="metric-number"><span class="counter" data-target="95">0</span>%</div>
+                        <div class="metric-label">Client Satisfaction</div>
+                    </div>
+                </div>
+
+            </div>
+            
+            <!-- Scroll Indicator -->
+            <div class="scroll-indicator">
+                <a href="#about" aria-label="Scroll down">
+                    <span class="mouse-icon">
+                        <span class="mouse-wheel"></span>
+                    </span>
+                    <span class="scroll-text">Scroll Down</span>
+                </a>
+            </div>
+        </section>
+
+        <!-- SECTION 2: ABOUT -->
+        <section id="about" class="about-section">
+            <div class="grid-container about-grid">
+                
+                <!-- Left: Professional image frame with glows -->
+                <div class="about-left" id="about-trigger-left">
+                    <div class="about-image-card">
+                        <div class="about-image-glow"></div>
+                        <div class="about-image-inner">
+                            <img src="assets/developer_portrait.png" alt="Olayori A. Oluwaseyi working" class="about-img">
+                        </div>
+                        <div class="about-status-tag">
+                            <span class="pulse-dot"></span>
+                            Available for projects
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right: Content & Skills -->
+                <div class="about-right">
+                    <h2 class="section-title">Building websites that help businesses grow online.</h2>
+                    <p class="about-intro">
+                        Hi, I’m Olayori. I specialize in designing and engineering premium digital products that bridge the gap between aesthetics and functionality. 
+                    </p>
+                    <div class="about-philosophy-grid">
+                        <div class="philosophy-item">
+                            <div class="philosophy-icon"><i data-lucide="eye"></i></div>
+                            <h3>Who I Am</h3>
+                            <p>A passionate developer dedicated to creating flawless, high-performance web applications that leave a lasting impact.</p>
+                        </div>
+                        <div class="philosophy-item">
+                            <div class="philosophy-icon"><i data-lucide="zap"></i></div>
+                            <h3>What I Do</h3>
+                            <p>Create bespoke custom animations, clean user-centric layouts, and robust backend systems to guarantee seamless performance.</p>
+                        </div>
+                        <div class="philosophy-item">
+                            <div class="philosophy-icon"><i data-lucide="users"></i></div>
+                            <h3>Who I Help</h3>
+                            <p>SaaS startups, high-end brands, and visionary businesses looking to elevate their online authority and convert visitors into clients.</p>
+                        </div>
+                        <div class="philosophy-item">
+                            <div class="philosophy-icon"><i data-lucide="sparkles"></i></div>
+                            <h3>Design Philosophy</h3>
+                            <p>Simplicity, responsiveness, and premium motion. Less clutter, more intent, and smooth interactions that keep users engaged.</p>
+                        </div>
+                    </div>
+
+                    <div class="skills-wrapper">
+                        <h3 class="skills-title">Skills & Technologies</h3>
+                        <div class="skills-container">
+                            <span class="skill-pill">HTML</span>
+                            <span class="skill-pill">CSS</span>
+                            <span class="skill-pill">JavaScript</span>
+                            <span class="skill-pill">React</span>
+                            <span class="skill-pill">Tailwind CSS</span>
+                            <span class="skill-pill">WordPress</span>
+                            <span class="skill-pill">Canva</span>
+                            <span class="skill-pill">Figma</span>
+                            <span class="skill-pill">Landing Pages</span>
+                            <span class="skill-pill">UI Design</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- SECTION 3: PROJECTS -->
+        <section id="projects" class="projects-section">
+            <div class="projects-header">
+                <span class="section-tag">Showcase</span>
+                <h2 class="section-title text-center">Featured Projects</h2>
+                <p class="section-subtitle">A curated selection of digital products built with pixel-perfect details, immersive micro-interactions, and high performance.</p>
+            </div>
+
+            <div class="projects-grid">
+                
+                <!-- Project 1 -->
+                <div class="project-card" id="project-card-1">
+                    <div class="project-image-container">
+                        <img src="assets/project_1.png" alt="ApexMetrics Dashboard Screenshot" class="project-img">
+                        <div class="project-overlay">
+                            <a href="#contact" class="btn-project-view btn-magnetic"><i data-lucide="external-link"></i></a>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <div class="project-meta">
+                            <span class="project-category">SaaS Dashboard</span>
+                            <span class="project-result"><i data-lucide="trending-up"></i> +142% Signup Rate</span>
+                        </div>
+                        <h3 class="project-name">ApexMetrics</h3>
+                        <p class="project-desc">A premium enterprise metrics and financial tracking platform that delivers crystal-clear data visualizations and clean analytics.</p>
+                        <a href="#contact" class="project-link btn-magnetic">View Project <i data-lucide="arrow-right"></i></a>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="project-card" id="project-card-2">
+                    <div class="project-image-container">
+                        <img src="assets/project_2.png" alt="AuraWear E-commerce Screenshot" class="project-img">
+                        <div class="project-overlay">
+                            <a href="#contact" class="btn-project-view btn-magnetic"><i data-lucide="external-link"></i></a>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <div class="project-meta">
+                            <span class="project-category">Luxury E-commerce</span>
+                            <span class="project-result"><i data-lucide="trending-up"></i> $1.2M Sales Generated</span>
+                        </div>
+                        <h3 class="project-name">AuraWear</h3>
+                        <p class="project-desc">An aesthetic minimalist clothing experience designed to captivate premium shoppers with fluid layout transitions and luxury visuals.</p>
+                        <a href="#contact" class="project-link btn-magnetic">View Project <i data-lucide="arrow-right"></i></a>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="project-card" id="project-card-3">
+                    <div class="project-image-container">
+                        <img src="assets/project_3.png" alt="NovaStudio Landing Screenshot" class="project-img">
+                        <div class="project-overlay">
+                            <a href="#contact" class="btn-project-view btn-magnetic"><i data-lucide="external-link"></i></a>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <div class="project-meta">
+                            <span class="project-category">Creative Agency</span>
+                            <span class="project-result"><i data-lucide="award"></i> FWA Site of the Day</span>
+                        </div>
+                        <h3 class="project-name">NovaStudio</h3>
+                        <p class="project-desc">A showcase website built for a premier architectural and design studio, focusing on large-scale parallax movements and immersive layouts.</p>
+                        <a href="#contact" class="project-link btn-magnetic">View Project <i data-lucide="arrow-right"></i></a>
+                    </div>
+                </div>
+
+                <!-- Project 4 -->
+                <div class="project-card" id="project-card-4">
+                    <div class="project-image-container">
+                        <img src="assets/project_4.png" alt="VeloBank Platform Screenshot" class="project-img">
+                        <div class="project-overlay">
+                            <a href="#contact" class="btn-project-view btn-magnetic"><i data-lucide="external-link"></i></a>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <div class="project-meta">
+                            <span class="project-category">FinTech Application</span>
+                            <span class="project-result"><i data-lucide="shield-check"></i> Bank-Grade Security UX</span>
+                        </div>
+                        <h3 class="project-name">VeloBank</h3>
+                        <p class="project-desc">A futuristic financial dashboard utilizing secure crypto-wallet integrations and interactive visual representations of wealth assets.</p>
+                        <a href="#contact" class="project-link btn-magnetic">View Project <i data-lucide="arrow-right"></i></a>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- SECTION 4: CONTACT -->
+        <section id="contact" class="contact-section">
+            <div class="grid-container contact-grid">
+                
+                <!-- Left Details -->
+                <div class="contact-left">
+                    <span class="section-tag">Let's Connect</span>
+                    <h2 class="section-title">Have a project in mind?<br>Let's build something exceptional.</h2>
+                    <p class="contact-desc">
+                        Looking to create a landing page that converts, a portfolio that captures attention, or a web product built with luxury precision? Get in touch and let's get it built.
+                    </p>
+                    
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <div class="contact-icon"><i data-lucide="mail"></i></div>
+                            <div>
+                                <div class="contact-label">Email Me</div>
+                                <a href="mailto:olayori.oluwaseyi.dev@gmail.com" class="contact-value link-accent">olayori.oluwaseyi.dev@gmail.com</a>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon"><i data-lucide="message-square"></i></div>
+                            <div>
+                                <div class="contact-label">WhatsApp Me</div>
+                                <a href="https://wa.me/2348123456789" target="_blank" class="contact-value link-accent">+234 (812) 345-6789</a>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <div class="contact-icon"><i data-lucide="map-pin"></i></div>
+                            <div>
+                                <div class="contact-label">Location</div>
+                                <span class="contact-value">Lagos, Nigeria (Available for Remote Work Worldwide)</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="socials-wrapper">
+                        <h3 class="socials-title">Follow My Work</h3>
+                        <div class="socials-container">
+                            <a href="https://github.com" target="_blank" class="social-link btn-magnetic" aria-label="GitHub"><i data-lucide="github"></i></a>
+                            <a href="https://linkedin.com" target="_blank" class="social-link btn-magnetic" aria-label="LinkedIn"><i data-lucide="linkedin"></i></a>
+                            <a href="https://twitter.com" target="_blank" class="social-link btn-magnetic" aria-label="Twitter"><i data-lucide="twitter"></i></a>
+                            <a href="https://dribbble.com" target="_blank" class="social-link btn-magnetic" aria-label="Dribbble"><i data-lucide="dribbble"></i></a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Contact Form -->
+                <div class="contact-right">
+                    <div class="contact-form-container">
+                        <div class="form-glow"></div>
+                        <form id="contact-form" class="contact-form">
+                            <div class="form-group">
+                                <label for="form-name">What's your name?</label>
+                                <input type="text" id="form-name" name="name" required placeholder="John Doe">
+                            </div>
+                            <div class="form-group">
+                                <label for="form-email">What's your email address?</label>
+                                <input type="email" id="form-email" name="email" required placeholder="john@example.com">
+                            </div>
+                            <div class="form-group">
+                                <label for="form-project">What project type are you planning?</label>
+                                <div class="custom-select-wrapper">
+                                    <select id="form-project" name="project_type" required>
+                                        <option value="" disabled selected>Select service type...</option>
+                                        <option value="saas">SaaS Website / Dashboard</option>
+                                        <option value="ecommerce">Luxury E-commerce Store</option>
+                                        <option value="landing">High-Converting Landing Page</option>
+                                        <option value="creative">Creative Portfolio / Agency Site</option>
+                                        <option value="custom">Bespoke Web Development</option>
+                                    </select>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label for="form-message">Tell me about your project goals</label>
+                                <textarea id="form-message" name="message" rows="5" required placeholder="Hello Olayori, I want to build a..."></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary btn-submit btn-magnetic" id="submit-btn">
+                                Send Message <i data-lucide="send"></i>
+                            </button>
+                            <div id="form-status" class="form-status"></div>
+                        </form>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-left">
+                <p>&copy; 2026 Olayori A. Oluwaseyi. All Rights Reserved.</p>
+            </div>
+            <div class="footer-center">
+                <span class="active-status"><span class="pulse-dot"></span> Serving clients worldwide</span>
+            </div>
+            <div class="footer-right">
+                <a href="#hero" class="back-to-top btn-magnetic" aria-label="Back to Top"><i data-lucide="arrow-up"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- GSAP Animations & Lenis CDN Libraries -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@studio-freight/lenis@1.0.42/dist/lenis.min.js"></script>
+    
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <!-- Supabase Client Library -->
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+
+    <!-- Custom Logic Script -->
+    <script src="script.js"></script>
+</body>
+</html>
