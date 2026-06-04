@@ -1,0 +1,19 @@
+/* src/index.css */
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html, body, #root {
+  height: 100%;
+  margin: 0;
+  font-family: 'Outfit', sans-serif;
+  background-color: #050505;
+  color: #ffffff;
+}
+
+/* Custom utilities for premium look */
+.btn-primary {
+  @apply bg-primary text-white py-3 px-6 rounded-full shadow-lg transition-transform transform hover:scale-105 hover:shadow-xl;
+}
